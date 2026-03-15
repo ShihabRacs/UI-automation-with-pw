@@ -1,0 +1,27 @@
+{
+  "name": "ui-automation-with-pw",
+  "version": "1.0.0",
+  "description": "UI automation project using Playwright + Cucumber BDD.",
+  "main": "index.js",
+  "scripts": {
+    "test":        "cucumber-js",
+    "test:tag":    "cucumber-js --tags",
+    "test:report": "start reports/cucumber-report.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShihabRacs/UI-automation-with-pw.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ShihabRacs/UI-automation-with-pw/issues"
+  },
+  "homepage": "https://github.com/ShihabRacs/UI-automation-with-pw#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@playwright/test": "^1.58.2"
+  }
+}
